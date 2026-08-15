@@ -20,8 +20,15 @@ yesterday".
 | **Removal** | stock went down | amber, `−2` |
 | **Relocation** | moved between locations | grey, `5×` — the total is unchanged |
 | **Correction** | batch edited | sign depending on the difference |
+| **Not delivered** | ordered but never arrived | grey, `1×` — no stock was booked |
 
 A correction that only changed a best-before date shows **BBD** instead of `+0`.
+
+**Not delivered** is the odd one out: it is the only type that records something
+that did *not* happen to your stock. It comes from closing a
+[delivery check](Delivery-check) with a shortfall. Booking stock for it would
+invent packs you never received; leaving no trace at all would make the
+shortfall unprovable later. So the line exists, and the amount is grey.
 
 ## Sources
 

@@ -35,15 +35,42 @@ supply them. Scan the item once later and it is complete.
 
 ## The counter
 
-The bar at the top shows *n of m packs checked*. It is a **checklist counter**,
-not stock:
+The bar at the top shows *n of m packs checked*, where *m* is what is still
+expected — packs Picnic has cancelled are not counted. Both buttons change
+stock:
 
-- The **+ button books** into stock and raises the counter.
-- The **− button only lowers the counter** — it books nothing out. Miscounted
-  and want to correct stock? Do that in the [storage location](Stock) or via
-  [Stocktake](Stocktake).
+- The **+ button books** one pack into stock and raises the counter.
+- The **− button books it back out** and lowers the counter. It undoes your last
+  booking on that line, taking the pack off the exact batch it went into, so the
+  [Journal](Journal) keeps naming the right location.
+
+If the counter came from somewhere other than this page — after a reload, say —
+there is no booking left to undo. The − button then only corrects the counter
+and tells you so. Correct the stock itself in the [storage location](Stock) or
+via [Stocktake](Stocktake).
 
 When everything is checked, the page says so and offers a link back to Stock.
+
+## When something is missing
+
+Not everything ordered always arrives. Two cases, handled differently.
+
+**Picnic told you in advance.** If Picnic cancelled a line — out of stock, the
+quality was not good enough, or it never made it onto the van — that line no
+longer counts towards what is expected. It stays visible, marked *not
+delivered* with the reason, so you can see what happened instead of wondering
+why a line vanished. Nothing to do; the delivery can still complete.
+
+Such a line also stops counting as *on its way* on the [Ordering](Ordering)
+page, so it gets suggested again rather than staying invisible until the next
+delivery.
+
+**It simply did not turn up.** Use *Finish check — n still open*. Proviant lists
+the packs that are missing and, once you confirm, records them in the Journal as
+*Not delivered*. **No stock is booked** — that is the point: the packs never
+arrived, so inventing stock for them would be a lie. What you get is a record
+that they were ordered and did not come, which is what you need when asking
+Picnic for a refund.
 
 ## Partial and cancelled deliveries
 
@@ -55,4 +82,5 @@ delivery looks incomplete, that is usually Picnic's own split, not a bug.
 ## What it leaves behind
 
 Every booking lands in the [Journal](Journal) with source *Delivery*, so you can
-reconstruct later what came in on which day.
+reconstruct later what came in on which day — including what did **not** come,
+if you confirmed a shortfall.

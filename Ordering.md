@@ -33,6 +33,14 @@ quantity:
 - 2 short, 1 already in the basket → 1 suggested.
 - 2 short, 2 already ordered → not suggested at all; the item is listed under
   "already in the basket or ordered" instead.
+- 2 short, 2 ordered but **cancelled by Picnic** → 2 suggested again. A line
+  Picnic will not deliver does not count as on its way.
+
+That last case is worth knowing about. Picnic marks a cancelled line only on the
+delivery, never on the order line itself — the line keeps its full quantity and
+full price and looks perfectly ordinary. Proviant reads the cancellation and
+discounts it, so an item Picnic dropped comes back as a suggestion instead of
+staying invisible until the delivery arrives without it.
 
 If Picnic cannot be reached for the basket or the open orders, the page says so
 plainly rather than pretending the list is complete.

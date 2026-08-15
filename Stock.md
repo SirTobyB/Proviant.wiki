@@ -57,6 +57,11 @@ If one removal spans several batches, the [Journal](Journal) records one line pe
 batch, each with its own location. That way "which shelf did this come off?"
 still has an honest answer.
 
+One deliberate exception: the − button in the
+[delivery check](Delivery-check) undoes *your last booking on that line* and so
+takes the pack off that exact batch, not the one expiring first. You are
+correcting a mistake you just made, not consuming stock.
+
 ## Where the numbers come from
 
 The line under the heading counts **packs**, not grams or litres: 36 packs in
