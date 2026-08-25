@@ -19,19 +19,36 @@ you pick location and best-before date, and *Book in & next* books one pack and
 returns to the scanner. This is the way that also captures best-before dates.
 
 **The + button** on a line books one pack immediately, into the item's default
-location (or the fallback you chose), without a date.
+location (or the fallback you chose), without a date. If the line is not in your
+catalogue yet, it asks where the new item belongs first — see below.
 
 **Visual check** — *Confirm all N open lines* books everything still open in one
 go. Each item goes to its own default location; those without one go to the
-location you pick in the panel. Fast, but no best-before dates.
+location you pick in the panel. Fast, but no best-before dates. Lines that are
+not in your catalogue yet get their own step first — see below.
 
 ## Unknown products are created for you
 
 If a delivered product is not in your catalogue yet, Proviant creates the item
 automatically from Picnic — with name, pack size, picture and the Picnic link
-already set. This happens with the + button and with the visual check, so
-unpacking never stalls on paperwork. EANs are not included; Picnic does not
-supply them. Scan the item once later and it is complete.
+already set. It asks you for one thing first: the **default location** the new
+item belongs to. Until that is set, nothing is created and nothing is booked.
+
+- **Visual check** — *Confirm all N open lines* leads to an extra step: every
+  item that is about to be created is listed with its picture and its own
+  location picker. The confirm button stays disabled while one is still blank,
+  and a note tells you how many are left.
+- **The + button and *+ Item*** — the question appears directly under the line
+  you tapped. Pick the location, then *Create & book in* (or *Create item*, which
+  only adds it to the catalogue).
+
+Why the insistence: an item without a default location has no home. Its stock
+lands wherever the fallback happens to point, and every later booking has to ask
+again. One decision while unpacking saves all of them. You can change it any time
+on the item's page.
+
+EANs are not included; Picnic does not supply them. Scan the item once later and
+it is complete.
 
 ## The counter
 
