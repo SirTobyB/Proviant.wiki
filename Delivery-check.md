@@ -68,6 +68,15 @@ via [Stocktake](Stocktake).
 
 When everything is checked, the page says so and offers a link back to Stock.
 
+## What you saved
+
+If any line in this delivery was actually charged at a discount, a *Total
+saved on this delivery* line appears under the progress bar, and each such
+line in the checklist below carries its own green *Saved: …* badge. Only
+lines that really were discounted show a badge — this is not an estimate, it
+comes straight from what Picnic charged for the line, not from the price
+cache used on [Ordering](Ordering) and [Recipes](Recipes#cost).
+
 ## When something is missing
 
 Not everything ordered always arrives. Two cases, handled differently.

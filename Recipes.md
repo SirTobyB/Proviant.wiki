@@ -30,9 +30,36 @@ Ingredients it cannot judge are shown as such rather than silently assumed:
 
 ## Servings
 
-The − and + buttons above the ingredient list scale every quantity. The base
-recipe is noted next to it, so you can always see what the original was. Scaling
-also changes what the shopping button will order.
+The − and + buttons above the ingredient list scale every quantity, starting
+at **3 servings** regardless of what the recipe was originally written for.
+The base recipe is noted next to it, so you can always see what the original
+was. Scaling also changes what the shopping button will order, and what the
+cost block below shows.
+
+## Cost
+
+Every recipe shows two totals, each with a per-serving figure:
+
+- **To buy** — only what your stock does not already cover, at the current
+  serving count. This is what the recipe would actually cost you today.
+- **All ingredients** — the same recipe as if the pantry were empty. Handy for
+  comparing recipes on their own terms, independent of what you happen to have
+  in stock.
+
+Both are already at discounted prices where a Picnic offer is running, with
+the amount saved broken out underneath as its own line. Both draw on the same
+price cache as [Ordering](Ordering) — see there for how a bulk lookup is not
+possible and why prices can be a day old. Opening a recipe tops up its own
+stale prices automatically, the same way the order page does. The recipe
+list, by contrast, only ever reads what is already cached — it does not
+trigger fetches of its own, so prices there catch up whenever you have opened
+the recipe or the order page recently.
+
+An ingredient with no linked item, or no cached price yet, does not silently
+drop out of the total: the total is shown as a lower bound, *from €…*, and the
+ingredients it could not price are named underneath. The recipe list shows the
+same idea in short form — an approximate price per serving, prefixed with *≥*
+whenever it is a lower bound rather than the full picture.
 
 ## Missing ingredients into the basket
 

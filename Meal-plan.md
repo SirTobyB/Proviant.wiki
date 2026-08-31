@@ -39,6 +39,15 @@ quietly dropped:
 - **units not comparable** — the recipe asks for grams, the item is counted in
   pieces.
 
+Above that button, the shopping list shows its own total — already at
+discounted prices where a Picnic offer is running, with an *incl. €… saved*
+note underneath spelling out how much of it is savings — so you know what the
+week is going to cost before you send anything to the basket. The figure is
+read from the same price cache as [Ordering](Ordering) and
+[Recipes](Recipes#cost); the meal plan does not refresh it itself, so open the
+order page first if the numbers look stale. If some item in the list has no
+cached price, a note says so rather than the total quietly leaving it out.
+
 ## Nothing is ordered automatically
 
 As everywhere in Proviant, this only fills the basket. Checkout stays in the
