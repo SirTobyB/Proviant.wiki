@@ -44,9 +44,13 @@ discounted prices where a Picnic offer is running, with an *incl. €… saved*
 note underneath spelling out how much of it is savings — so you know what the
 week is going to cost before you send anything to the basket. The figure is
 read from the same price cache as [Ordering](Ordering) and
-[Recipes](Recipes#cost); the meal plan does not refresh it itself, so open the
-order page first if the numbers look stale. If some item in the list has no
-cached price, a note says so rather than the total quietly leaving it out.
+[Recipes](Recipes#cost); the meal plan does not refresh it itself. Simply
+opening the order page will not help either — its automatic top-up only
+covers items that are themselves below minimum stock, and a meal-plan
+ingredient rarely is. If the numbers look stale, use **Refresh prices** on the
+[order page](Ordering#prices-and-savings), which forces every linked article.
+If some item in the list has no cached price, a note says so rather than the
+total quietly leaving it out.
 
 ## Nothing is ordered automatically
 

@@ -49,11 +49,13 @@ Every recipe shows two totals, each with a per-serving figure:
 Both are already at discounted prices where a Picnic offer is running, with
 the amount saved broken out underneath as its own line. Both draw on the same
 price cache as [Ordering](Ordering) — see there for how a bulk lookup is not
-possible and why prices can be a day old. Opening a recipe tops up its own
-stale prices automatically, the same way the order page does. The recipe
-list, by contrast, only ever reads what is already cached — it does not
-trigger fetches of its own, so prices there catch up whenever you have opened
-the recipe or the order page recently.
+possible and why prices can be a day old. Opening a recipe tops up that
+recipe's own stale prices automatically, the same way the order page does for
+its suggestions. The recipe list, by contrast, only ever reads what is
+already cached — it does not trigger fetches of its own, so prices there
+catch up only once you have opened that specific recipe (the order page's
+top-up will not help unless the ingredient also happens to be a low-stock
+suggestion there).
 
 An ingredient with no linked item, or no cached price yet, does not silently
 drop out of the total: the total is shown as a lower bound, *from €…*, and the

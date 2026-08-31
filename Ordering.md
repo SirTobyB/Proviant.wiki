@@ -63,7 +63,7 @@ underneath.
 Prices come from a local cache, not a live lookup — Picnic offers no bulk
 price endpoint, so checking every item would mean one HTTP call per product on
 every page load. The order page tops up prices older than a day automatically,
-a few at a time, so the list never stalls waiting on Picnic. **Refresh
+up to 20 at a time, so the list never stalls waiting on Picnic. **Refresh
 prices** at the top forces a full refresh regardless of age; use it before
 relying on the numbers for a real order. A price that has never been fetched
 shows as *No price known* rather than as zero.
