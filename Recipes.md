@@ -58,10 +58,18 @@ top-up will not help unless the ingredient also happens to be a low-stock
 suggestion there).
 
 An ingredient with no linked item, or no cached price yet, does not silently
-drop out of the total: the total is shown as a lower bound, *from €…*, and the
-ingredients it could not price are named underneath. The recipe list shows the
-same idea in short form — an approximate price per serving, prefixed with *≥*
-whenever it is a lower bound rather than the full picture.
+drop out of the total: both the total and the per-serving figure are shown as
+a lower bound, *from €…*, and the ingredients it could not price are named
+underneath.
+
+The recipe list shows the same idea in short form: *approx. €…/serving*,
+wrapped as *from approx. €…/serving* whenever it is a lower bound rather than
+the full picture. That tile figure is calculated at the recipe's **own**
+serving count, not at the 3 the detail page starts with — so it lines up with
+the serving count printed beside it, and it is not distorted by rounding a
+twelve-serving cake down to three. Because the list never fetches prices
+itself, it also names how old they are: *Prices as of …*, taken from the
+oldest price on the page.
 
 ## Missing ingredients into the basket
 

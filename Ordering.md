@@ -60,6 +60,10 @@ currently discounted at Picnic carries a green badge with the euro amount you
 save on it; the total adds those up into a *Savings included: …* note
 underneath.
 
+The total describes exactly what the button will send: untick an item or
+change a quantity and it follows immediately, so the figure you read is never
+for a basket other than the one you are about to fill.
+
 Prices come from a local cache, not a live lookup — Picnic offers no bulk
 price endpoint, so checking every item would mean one HTTP call per product on
 every page load. The order page tops up prices older than a day automatically,

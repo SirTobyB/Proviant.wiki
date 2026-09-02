@@ -77,6 +77,11 @@ lines that really were discounted show a badge — this is not an estimate, it
 comes straight from what Picnic charged for the line, not from the price
 cache used on [Ordering](Ordering) and [Recipes](Recipes#cost).
 
+Anything Picnic cancelled is left out of that figure. If a discounted item was
+only partly delivered, the saving counts for the delivered part alone; if it
+did not come at all, it contributes nothing and shows no badge. The number is
+what you saved on goods that actually arrived, not on what was ordered.
+
 ## When something is missing
 
 Not everything ordered always arrives. Two cases, handled differently.
