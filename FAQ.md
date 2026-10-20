@@ -54,6 +54,15 @@ the password is silently truncated at that point.
 If you have tried several times, wait: after five failures the username is
 locked for a minute, doubling up to 15 minutes. See [Users](Users#failed-logins).
 
+## How long do I stay signed in?
+
+As long as you keep using the app. Every visit extends the session to another
+30 days, so you only have to sign in again after 30 days without opening
+Proviant on that device. You are signed out earlier if you sign out yourself,
+clear the browser's site data, or your password is changed (that ends all other
+sessions). Proviant never stores your password on the device — if the phone
+fills it in for you, that is the browser's or system's password manager.
+
 ## Suggestions keep showing items I already ordered
 
 They should not — the suggestions are reconciled against your basket and your
