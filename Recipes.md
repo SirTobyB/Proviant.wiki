@@ -110,6 +110,22 @@ steps.
 - Variations Picnic offers alongside a recipe (say, a vegan swap) are not
   imported.
 
+**Import all** (above the list) imports every recipe shown that you don't have
+yet — use the search box first to import only some of them. Recipes are fetched
+one after another with a short pause, so a long list takes a while (roughly
+3–4 seconds per recipe); a progress bar shows how far it got, and **Stop** ends
+it after the current recipe. Recipes that already exist are skipped, so running
+it again simply carries on. If Picnic refuses because of too many requests, or
+the Picnic login has expired, the import stops straight away instead of
+retrying — wait a little and start it again.
+
 Recipes imported before this change keep their amounts; if one looks off, adjust
-it by hand. Recipe images are not publicly accessible and are therefore not
-imported.
+it by hand. Recipe images are not accessible through Picnic's interface and are
+therefore not imported — add a photo of your own via *Edit* if you like.
+
+## Deleting a recipe
+
+**Delete recipe** sits at the top of a recipe's page, next to *Edit*. It asks
+once more before anything happens; deleting removes the recipe together with its
+ingredients and photo, and it disappears from the weekly plan. Your items and
+stock are not touched.
