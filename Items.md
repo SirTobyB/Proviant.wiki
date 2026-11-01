@@ -15,7 +15,13 @@ Three ways, fastest first:
    lists everything your household buys at Picnic, grouped by aisle. Picture,
    pack size, product data and the Picnic link come attached. Items you already
    have are marked and never imported twice. The quickest way to fill an empty
-   catalogue.
+   catalogue. Items are fetched one after another with a short pause, so a
+   large selection (say, all favourites) takes a few minutes; a progress bar
+   shows how far it got and **Stop** ends it after the current item. If Picnic
+   refuses because of too many requests, or the Picnic login has expired, the
+   import stops straight away — start it again later, items already imported
+   are skipped. Items Picnic could not supply product data for are listed at
+   the end; fetch the data later on the item's page.
 3. **By hand** (*+ New item*).
 
 ## The fields
