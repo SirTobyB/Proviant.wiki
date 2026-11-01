@@ -10,9 +10,12 @@ Three ways, fastest first:
 1. **Scan a barcode.** [Scanning](Scanning) an unknown EAN offers to create the
    item; name, pack size and picture come from Open Food Facts when the product
    is known there.
-2. **Import from orders** (*Items → Picnic import*). Takes products from your
-   last ten Picnic deliveries, with picture, pack size and the Picnic link
-   already attached. The quickest way to fill an empty catalogue.
+2. **Import from Picnic** (*Items → Picnic import*). Two sources: *Recent
+   deliveries* takes products from your last ten Picnic deliveries; *Favourites*
+   lists everything your household buys at Picnic, grouped by aisle. Picture,
+   pack size, product data and the Picnic link come attached. Items you already
+   have are marked and never imported twice. The quickest way to fill an empty
+   catalogue.
 3. **By hand** (*+ New item*).
 
 ## The fields
@@ -25,6 +28,7 @@ Three ways, fastest first:
 | **Minimum stock** | Below this, the item appears in [order suggestions](Ordering). `0` means never suggest. |
 | **Default location** | Where quick corrections and stocktake surpluses are booked. |
 | **Tags** | Free labels, used as filters in the item list and stocktake. |
+| **Brand, country of origin, organic** | Taken over from Picnic on import, editable by hand. Picnic only states the country of origin for fresh produce. |
 | **Picnic link** | The product ID used for ordering and for matching deliveries. |
 | **Picture** | Uploaded, or taken automatically from Open Food Facts or Picnic. |
 
@@ -43,6 +47,31 @@ Two ways to set it:
 
 A product can exist in Picnic's catalogue under several IDs, and IDs sometimes
 disappear. If an order lands nowhere, see [Ordering](Ordering#nothing-arrived).
+
+## Product data from Picnic
+
+For linked items the item page shows a small box with brand, country of origin,
+an *Organic* badge, Picnic's current **unit price** (e.g. `€2.99/kg`) and, folded
+away, the **nutrition table**. The unit price is fetched live and never stored —
+it moves with the price. *Update data from Picnic* fetches brand, origin,
+organic flag and nutrition again and overwrites the stored values; use it for
+items created before this existed.
+
+Organic means Picnic shows an organic seal on the product (*Bio*, *Demeter* …).
+A name like "Bio Salatgurke" alone does not count.
+
+## Into the Picnic basket
+
+**🛒 +1** puts one pack of the item into your Picnic basket and shows how many
+are already in it. It is on the item page, on the [Offers](Offers) page and — on
+tablets and larger screens — in every row of the item list. Proviant checks the
+basket afterwards and tells you if Picnic did not take it.
+
+## Filters in the item list
+
+Besides search and tags, two switches narrow the list: **Without default
+location** (also counts items whose location was retired) and **On offer**. They
+combine with each other and live in the address, so a bookmark keeps them.
 
 ## Tags
 

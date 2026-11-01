@@ -45,6 +45,35 @@ staying invisible until the delivery arrives without it.
 If Picnic cannot be reached for the basket or the open orders, the page says so
 plainly rather than pretending the list is complete.
 
+## The basket
+
+Above the suggestions sits your **Picnic basket**, folded open whenever it is
+not empty:
+
+- Every product with quantity and price. **− / +** change the quantity, 🗑
+  removes the product altogether. Products Proviant knows link to their item.
+- **Not available** products are listed first in red, with the reason and up to
+  three replacements Picnic suggests. **Swap** takes the unavailable product
+  out and puts the replacement in, in the same quantity. If the replacement does
+  not arrive, the original goes back in and you get a message.
+- The **delivery slot** — Picnic preselects one until you choose — and how far
+  the basket is from the **minimum order value**.
+- While a delivery is on its way, a line at the top shows its **expected
+  arrival time** (as of loading the page).
+
+The delivery slot can only be changed in the Picnic app, like checkout itself.
+Every change is read back from Picnic, so a change that did not stick is
+reported rather than shown as done.
+
+## Bulk discounts
+
+Some Picnic prices drop with quantity ("from 3 items €2.19 each"), and multi-buy
+offers ("1+1 free", "2 for €4.99") work the same way. When **exactly one** more
+pack would reach such a step, the suggestion says so — *From 3 items €2.19 each
+– one more costs only €1.99 extra* — with a button to raise the quantity. The
+same hint appears on basket lines, with a +1 button. Quantities never change on
+their own.
+
 ## Ordering
 
 Tick what you want — quantities are pre-filled and editable — and press the
@@ -55,7 +84,9 @@ first.
 ## Prices and savings
 
 Each suggested item shows its price, and a total sits above the button at the
-bottom, already at discounted prices where an offer is running. An item
+bottom, already at discounted prices where an offer is running. Multi-buy
+offers and price steps only count once the quantity reaches them — one pack of
+a "2 for €4.99" product is charged at the regular price. An item
 currently discounted at Picnic carries a green badge with the euro amount you
 save on it; the total adds those up into a *Savings included: …* note
 underneath.

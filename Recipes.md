@@ -94,11 +94,22 @@ date. That is the only thing feeding the cooldown, so it is worth pressing.
 
 ## Importing from Picnic
 
-*Recipes → Picnic import* takes recipes from Picnic's recipe pages including
-servings, ingredients, steps and tip. Ingredients arrive as **free text**; link
-them to items afterwards to make the recipe checkable and orderable.
+*Recipes → Picnic import* has three tabs: **Picnic recipes** (Picnic's recipe
+pages), **Saved** (recipes you saved in the Picnic app) and **My own** (recipes
+you created there). A recipe arrives with servings, ingredient amounts and
+steps.
 
-Picnic's recipe pages are undocumented and change without notice. The parser is
-deliberately cautious: when it cannot make sense of a page it imports nothing
-rather than guessing. Recipe images are not publicly accessible and are
-therefore not imported.
+- Amounts always match the recipe's **default servings**. Picnic otherwise
+  shows a recipe for whatever number of servings you last picked in the app.
+- An ingredient whose Picnic product is already one of your items is **linked**
+  straight away and counts towards *cookable*; the others arrive as free text —
+  link them afterwards.
+- **Pantry staples** Picnic does not preselect (salt, pepper, oil, onions …) are
+  imported too and named once more at the end of the method under *Aus dem
+  Vorrat* ("from the pantry").
+- Variations Picnic offers alongside a recipe (say, a vegan swap) are not
+  imported.
+
+Recipes imported before this change keep their amounts; if one looks off, adjust
+it by hand. Recipe images are not publicly accessible and are therefore not
+imported.

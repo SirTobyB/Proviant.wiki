@@ -16,6 +16,7 @@
 
 **Picnic**
 - [Ordering](Ordering)
+- [Offers](Offers)
 - [Delivery check](Delivery-check)
 
 **Administration**
