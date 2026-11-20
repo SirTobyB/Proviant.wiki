@@ -19,8 +19,11 @@ create a second batch; the quantity of the existing one goes up.
 When Proviant is [connected to Picnic](Ordering) and a delivery is open, a green
 card at the top shows when it arrives:
 
-- **Before delivery day:** the day and the booked window, e.g.
-  *Tue 24/11, 18:00–19:00* — enough to plan who needs to be at home.
+- **Before the driver sets off:** the day and the time window — the same
+  narrowed window the Picnic app shows, e.g. *Today, 15:44–16:04*, with the
+  booked two-hour window next to it (*booked 14:30–16:30*). Until Picnic has
+  narrowed it down, the card shows the booked window alone, e.g.
+  *Tue 24/11, 14:30–16:30* — enough to plan who needs to be at home.
 - **On delivery day**, once the driver is on the way: the exact expected
   arrival, e.g. *Today at about 18:24*, with the booked window next to it.
 

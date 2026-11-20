@@ -58,7 +58,7 @@ not empty:
   not arrive, the original goes back in and you get a message.
 - The **delivery slot** — Picnic preselects one until you choose — and how far
   the basket is from the **minimum order value**.
-- A line at the top shows the **next delivery**: its day and booked window and,
+- A line at the top shows the **next delivery**: its day and time window and,
   once the driver is on the way, the exact expected arrival — the same card as
   on the [Stock](Stock#next-delivery) page (as of loading the page; only the
   Stock page updates itself).
