@@ -14,6 +14,22 @@ you about the older jar while the newer one is still fine.
 Booking the same item into the same location with the same date does **not**
 create a second batch; the quantity of the existing one goes up.
 
+## Next delivery
+
+When Proviant is [connected to Picnic](Ordering) and a delivery is open, a green
+card at the top shows when it arrives:
+
+- **Before delivery day:** the day and the booked window, e.g.
+  *Tue 24/11, 18:00–19:00* — enough to plan who needs to be at home.
+- **On delivery day**, once the driver is on the way: the exact expected
+  arrival, e.g. *Today at about 18:24*, with the booked window next to it.
+
+From twelve hours before the window, the card updates itself every two minutes
+while the page is open in the foreground, so a late driver shows up without
+reloading. If several deliveries are open, the card shows the next one. Without
+a Picnic connection there is no card, and if Picnic is unreachable the card is
+simply missing — the rest of the page never waits for it.
+
 ## Expiring soon
 
 The top section lists every batch whose best-before date is within the next 14

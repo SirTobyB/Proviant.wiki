@@ -58,8 +58,10 @@ not empty:
   not arrive, the original goes back in and you get a message.
 - The **delivery slot** — Picnic preselects one until you choose — and how far
   the basket is from the **minimum order value**.
-- While a delivery is on its way, a line at the top shows its **expected
-  arrival time** (as of loading the page).
+- A line at the top shows the **next delivery**: its day and booked window and,
+  once the driver is on the way, the exact expected arrival — the same card as
+  on the [Stock](Stock#next-delivery) page (as of loading the page; only the
+  Stock page updates itself).
 
 The delivery slot can only be changed in the Picnic app, like checkout itself.
 Every change is read back from Picnic, so a change that did not stick is
