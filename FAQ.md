@@ -47,9 +47,13 @@ document that would run in your browser when opened directly.
 
 ## The login says my password is wrong, but it is right
 
-If your password contains `#` or `$` and you set it through `.env` or
-`docker-compose.yml`, check the quoting. An unquoted `#` starts a comment and
-the password is silently truncated at that point.
+If your password contains `#` or `$` and you set it through `.env`, check the
+quoting (single quotes). An unquoted `#` starts a comment and the password is
+silently truncated at that point.
+
+On a fresh installation, check the container log: if `ADMIN_PASSWORD` is shorter
+than 12 characters, no admin is created at all. Set a longer one and restart —
+the admin is created as long as no user exists yet.
 
 If you have tried several times, wait: after five failures the username is
 locked for a minute, doubling up to 15 minutes. See [Users](Users#failed-logins).

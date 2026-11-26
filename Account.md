@@ -28,7 +28,8 @@ the right language immediately — no flash of English before switching.
 
 ## Password
 
-Change your own password here; you need the current one. Changing it signs out
+Change your own password here; you need the current one, and the new one needs
+at least 12 characters. Changing it signs out
 all your other sessions, which is what you want if you suspect someone else got
 in.
 

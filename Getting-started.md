@@ -6,10 +6,12 @@ the ready-made Docker image.
 ## 1. Start the container
 
 ```sh
+cp .env.example .env    # fill in the values from step 2 first
 docker compose -f docker-compose.prod.yml up -d
 ```
 
-The compose file pulls `ghcr.io/sirtobyb/proviant:latest`. The app listens on
+The compose file contains no credentials of its own — it reads them from the
+`.env` next to it (in Portainer: "Environment variables"). It pulls `ghcr.io/sirtobyb/proviant:latest`. The app listens on
 port 3000; everything persistent (database, pictures, Picnic auth key) lives in
 the `./data` volume. Migrations run automatically on every start, so upgrades
 need no manual steps.
@@ -21,18 +23,18 @@ The ones you cannot skip:
 | Variable | What it does |
 | --- | --- |
 | `ORIGIN` | The public URL of your installation. adapter-node uses it for CSRF protection — if it does not match the address you actually open, every form submission fails. |
-| `ADMIN_USERNAME`, `ADMIN_PASSWORD` | The first administrator. Created **only** on the very first start, while no user exists. Without them you cannot get in. |
+| `ADMIN_USERNAME`, `ADMIN_PASSWORD` | The first administrator. Created **only** on the very first start, while no user exists. Without them you cannot get in. The password needs at least 12 characters — a shorter one creates no admin, and the container log says why. Pick a username that is not easy to guess; "admin" is the first thing anyone tries. |
 | `PICNIC_USERNAME`, `PICNIC_PASSWORD` | Only needed for the Picnic features. Everything else works without them. |
 
-> **Passwords containing `#` or `$` must be quoted** in `.env` and in
-> `docker-compose*.yml`. An unquoted `#` starts a comment and your password is
-> silently truncated — the login then fails for no visible reason.
+> **Passwords containing `#` or `$` must be quoted** in `.env` — single quotes,
+> so that `$` is not expanded either. An unquoted `#` starts a comment and your
+> password is silently truncated — the login then fails for no visible reason.
 
 ## 3. Sign in
 
 Open your `ORIGIN` address and sign in with the admin you configured. Change the
 password on the [Account](Account) page right away; the one from the environment
-variable is visible to anyone who can read the compose file.
+variable is visible to anyone who can read the `.env` or the container settings.
 
 ## 4. Install it on your phone
 

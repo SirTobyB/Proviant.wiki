@@ -19,7 +19,8 @@ Most households need exactly one admin. Everyday work never requires the role.
 
 *+ New user* asks for username, email, password and role. Usernames need at
 least three characters and may contain letters, digits, dot, underscore and
-hyphen; passwords at least six.
+hyphen; passwords at least twelve. Length matters more than special characters —
+a long random password from a password manager is best.
 
 *Edit* changes email, role and — optionally — the password. Leave the password
 field empty to keep the current one.
